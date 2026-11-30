@@ -12,7 +12,7 @@ Players take turns placing X and O on a nine-square board, competing to get thre
 
 ## Application Preview
 
-![Tic-Tac-Woah! gameplay interface](img/tic-tac-woah.png)
+![Tic-Tac-Woah! gameplay interface](tic-tac-woah.png)
 
 ## Features
 
